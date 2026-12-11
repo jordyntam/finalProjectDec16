@@ -1,6 +1,11 @@
 package util;
 
 public class Util {
+    /**
+     * Converts the first letter of each word to uppercase and the rest to lowercase.
+     * @param str The string to convert to title case
+     * @return Returns the string in title case
+     */
     public static String toTitleCase(String str) {
         if (str == null) {
             return null;
