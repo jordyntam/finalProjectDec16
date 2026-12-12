@@ -20,7 +20,7 @@ public class Department {
      * @param departmentName The department name to validate
      * @return Returns true if the department name is valid, returns false otherwise
      */
-    public boolean isDepartmentNameValid(String departmentName) {
+    public static boolean isDepartmentNameValid(String departmentName) {
         if (departmentName == null || departmentName.trim().isEmpty()) {
             return false;
         }
@@ -40,7 +40,7 @@ public class Department {
      */
     public Department(String departmentName) {
         if (isDepartmentNameValid(departmentName)) {
-            departmentId = String.format("%02d", nextId++);
+            departmentId = "D" + String.format("%02d", nextId++);
             this.departmentName = Util.toTitleCase(departmentName);
         }
     }
